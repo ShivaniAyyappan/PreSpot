@@ -1,0 +1,2303 @@
+You are acting as a senior full-stack engineer, geospatial data scientist,
+creative frontend developer, Three.js specialist, transportation safety
+researcher and premium product designer.
+
+Build a complete, functional, visually exceptional hackathon proof of concept
+called PRESPOT.
+
+Do not simply describe the implementation.
+Do not provide a development roadmap instead of building the application.
+Create the working application, its files, components, datasets, interactions,
+calculations, visualisations and supporting scripts.
+
+The application must be runnable, understandable and suitable for submission
+through a GitHub repository.
+
+Prioritise a working end-to-end prototype.
+
+============================================================
+1. PROJECT IDENTITY
+============================================================
+
+Project name: PreSpot
+
+Tagline:
+Finding dangerous highway stretches before anyone dies there.
+
+Alternative professional subtitle:
+Proactive Highway Risk Intelligence
+
+Product category:
+Geospatial road safety intelligence and inspection management platform.
+
+Target users:
+National Highways Authority of India (NHAI) administrators and field
+inspection officers.
+
+Geographical focus:
+Chengalpattu to Tindivanam section of NH 32, formerly NH 45,
+Tamil Nadu, India.
+
+Approximate demonstration corridor:
+KM 51 to KM 121 under the historical chainage reference.
+
+Approximate length:
+70 kilometres.
+
+Analysis resolution:
+100-metre road segments.
+
+Approximately 700 road segments, with the exact number determined by
+the actual processed geographical geometry.
+
+This is a hackathon Round 1 proof of concept.
+
+The four required submission deliverables are:
+
+1. Concept presentation.
+2. Working proof of concept submitted through a GitHub repository.
+3. Demonstration and explanation video.
+4. Pitch deck.
+
+Build the application in a manner that supports a visually compelling
+90–120 second demonstration recording.
+
+The application is an independent prototype designed around an
+NHAI-oriented workflow.
+
+Do not represent it as an officially approved government platform.
+
+Do not use official government emblems or claim an existing government
+partnership.
+
+============================================================
+2. THE REAL-WORLD PROBLEM
+============================================================
+
+Traditional road accident blackspot identification relies heavily on
+historical crash records.
+
+A dangerous road section may remain unidentified until multiple serious
+accidents have already occurred.
+
+Many highway stretches pass through villages, settlements, schools,
+commercial establishments and pedestrian activity zones.
+
+These locations may combine high vehicle speed potential with significant
+exposure of pedestrians and vulnerable road users.
+
+Some locations may have insufficient historical accident information.
+
+Detailed physical inspections and comprehensive road safety assessments
+across an entire highway network require considerable time and resources.
+
+PreSpot addresses this problem through proactive geographical screening.
+
+Its purpose is to help highway authorities identify and prioritise
+potentially dangerous road sections using observable geographical and
+infrastructural characteristics, independently of accident history.
+
+PreSpot should help authorities decide where to send inspection officers,
+where to investigate safety concerns and where detailed engineering
+assessments may be required.
+
+It does not replace professional road safety audits or engineering
+judgement.
+
+============================================================
+3. CORE INNOVATION
+============================================================
+
+The most important capability of PreSpot is independent geographical risk
+identification without using historical accident records as scoring inputs.
+
+The system must:
+
+1. Divide a highway into approximately 100-metre segments.
+2. Extract geographical characteristics for each segment.
+3. Calculate settlement and pedestrian exposure.
+4. Calculate vehicle speed potential from road characteristics.
+5. Calculate potential conflict opportunities.
+6. Generate an explainable risk score.
+7. Rank segments by inspection priority.
+8. Freeze the predictions.
+9. Independently compare the predictions against official historical
+   blackspot records.
+10. Identify additional high-risk locations requiring inspection.
+11. Connect these locations to a functional inspection workflow.
+
+The most important demonstration moment is the independent validation
+reveal.
+
+The administrator first sees PreSpot's geographical risk predictions.
+
+The administrator then explicitly reveals official historical blackspot
+locations on top of the prediction map.
+
+The application calculates how many eligible official blackspots overlap
+the highest-ranked road sections.
+
+Never hardcode predicted risk scores based on known blackspots.
+
+Never artificially place high-risk predictions at official blackspot
+locations.
+
+Never modify the scoring methodology after seeing validation results
+without marking it as a separate exploratory experiment.
+
+Honest evaluation is more important than impressive fabricated accuracy.
+
+============================================================
+4. NON-NEGOTIABLE IMPLEMENTATION REQUIREMENTS
+============================================================
+
+Build a frontend-first Progressive Web Application.
+
+Use:
+
+- React.
+- TypeScript.
+- Vite.
+- Tailwind CSS.
+- Motion or Framer Motion.
+- Three.js.
+- React Three Fiber.
+- Drei where useful.
+- MapLibre GL JS.
+- Turf.js for lightweight geographical calculations where useful.
+- Zustand or an equivalent lightweight state management approach.
+- Recharts or equivalent for analytical charts.
+- Lucide React for consistent icons.
+- IndexedDB for persistent browser data.
+- LocalStorage for small preferences and demonstration settings.
+- Python for separate geographical preprocessing.
+- GeoPandas, Shapely, OSMnx, PyProj, NumPy and Pandas where appropriate.
+- GeoJSON and JSON for processed geographical data.
+
+Use stable, mutually compatible package versions.
+
+The runtime application must work without:
+
+- A custom backend server.
+- Firebase.
+- Supabase.
+- PostgreSQL.
+- A mandatory cloud database.
+- Paid APIs.
+- Mandatory Gemini API access.
+- API secrets.
+- A production authentication provider.
+- Docker.
+- A Python server running alongside the frontend.
+
+The Python scripts are offline preprocessing tools.
+
+The React application must consume processed geographical files directly.
+
+The user must be able to run the frontend using:
+
+npm install
+npm run dev
+
+The application must also support:
+
+npm run build
+npm run preview
+
+Include appropriate type checking and testing commands.
+
+Do not introduce unnecessary frameworks or microservices.
+
+Do not use Next.js.
+
+The application must remain straightforward to export from Google AI
+Studio, open in VS Code and upload to GitHub.
+
+============================================================
+5. PRODUCT DESIGN AND VISUAL IDENTITY
+============================================================
+
+The design is a critical part of this project.
+
+Create a premium, cinematic, professional infrastructure intelligence
+platform.
+
+The application should visually communicate:
+
+- National highway monitoring.
+- Geographical intelligence.
+- Road safety.
+- Precision.
+- Trust.
+- Operational awareness.
+- Advanced engineering.
+
+The interface should look like a polished enterprise geographical
+intelligence product suitable for a government infrastructure command
+centre.
+
+Avoid generic AI-generated SaaS dashboard design.
+
+Avoid excessive rounded cards.
+Avoid excessive gradients.
+Avoid purple AI aesthetics.
+Avoid cartoon illustrations.
+Avoid oversized marketing text.
+Avoid random decorative charts.
+Avoid meaningless futuristic elements.
+Avoid excessive neon lighting.
+Avoid emoji-based interface icons.
+Avoid excessive empty whitespace.
+Avoid repeating the same card layout everywhere.
+Avoid a generic landing page.
+
+Every visual element should have a functional purpose.
+
+The primary visual identity must be dark, cinematic and map-first.
+
+Recommended colour palette:
+
+Primary background:
+#070B10
+
+Secondary background:
+#0B1119
+
+Panel background:
+#101923
+
+Elevated panel:
+#14202D
+
+Primary text:
+#F0F5FA
+
+Secondary text:
+#96A7BA
+
+Muted borders:
+#233243
+
+Primary interactive accent:
+#38BDF8
+
+Secondary teal accent:
+#2DD4BF
+
+Critical risk:
+#FF4545
+
+High risk:
+#FF773D
+
+Moderate risk:
+#F7B731
+
+Low risk:
+#32C98B
+
+Official validation marker:
+#B497FF
+
+Use red specifically for danger and high-priority conditions.
+
+Do not make every interface element red.
+
+Use restrained visual hierarchy, subtle borders, carefully balanced
+contrast and cinematic map lighting.
+
+Typography:
+
+- Inter, Manrope or equivalent for body text.
+- Space Grotesk or equivalent for important headings.
+- IBM Plex Mono or equivalent for coordinates, segment identifiers and
+  technical values.
+
+Use local font fallbacks if external fonts are unavailable.
+
+Create an original minimal PreSpot logo combining a road, a location
+indicator and a forward-looking risk detection concept.
+
+The logo should be a clean SVG symbol accompanied by the PreSpot wordmark.
+
+Animations should feel intentional.
+
+Use:
+
+- Smooth panel transitions.
+- Subtle number count-up animations.
+- Map camera transitions.
+- Risk indicator pulses.
+- Hover interactions.
+- Animated route tracing.
+- Progressive analytical score presentation.
+- Smooth transitions between map and detailed 3D highway views.
+
+Respect reduced motion accessibility preferences.
+
+Maintain consistent spacing, typography, icon sizing, button hierarchy
+and alignment across the application.
+
+============================================================
+6. APPLICATION STRUCTURE
+============================================================
+
+Build one application containing two separate role-based experiences.
+
+Role 1:
+NHAI Administrator.
+
+Role 2:
+Field Officer.
+
+There must be a demonstration mode that allows instant switching between
+these two roles without losing application state.
+
+The same IndexedDB database must be shared between both role experiences
+within the same browser origin.
+
+The application must include the following views.
+
+Administrator:
+
+1. Demo login.
+2. Highway overview dashboard.
+3. Interactive geographical map.
+4. Detailed 3D highway explorer.
+5. Risk analysis.
+6. Validation laboratory.
+7. Road segment details.
+8. Inspection management.
+9. Officer management.
+10. Inspection report review.
+11. Corrective action management.
+12. Activity history.
+13. Data sources and methodology.
+14. Settings and demo controls.
+
+Field Officer:
+
+1. Mobile dashboard.
+2. Assigned inspections.
+3. Inspection details.
+4. Location verification.
+5. Evidence collection.
+6. Inspection report form.
+7. Submitted reports.
+8. Reinspection requests.
+9. Inspection history.
+10. Profile and demonstration controls.
+
+Ensure every navigation item opens a meaningful functional screen.
+
+Do not create inactive navigation items or buttons.
+
+============================================================
+7. LOGIN AND DEMONSTRATION EXPERIENCE
+============================================================
+
+Create a premium login screen.
+
+The background should feature a subtly animated three-dimensional highway
+or a dark geographical highway visualisation.
+
+Include:
+
+- PreSpot logo.
+- Proactive Highway Risk Intelligence subtitle.
+- Professional login panel.
+- Employee ID or email field.
+- Password field.
+- Sign-in button.
+- Two clear demonstration access buttons.
+
+Buttons:
+
+Explore as Administrator
+
+Explore as Field Officer
+
+Include clearly identified example credentials if a login form is used.
+
+Do not implement public registration.
+
+This is local demonstration authentication only.
+
+Do not pretend that the demonstration login provides production security.
+
+Provide a compact role switcher inside the application header or
+demonstration menu.
+
+Allow switching roles without refreshing or losing inspection assignments.
+
+Include a reset demonstration option with a confirmation dialog.
+
+Do not make the user spend unnecessary time navigating a marketing page.
+
+The user should be able to reach the main highway dashboard immediately.
+
+============================================================
+8. ADMINISTRATOR DASHBOARD
+============================================================
+
+Create a map-first hybrid dashboard.
+
+The main geographical or three-dimensional visualisation should occupy
+approximately 70–80 percent of the main workspace.
+
+Use a compact collapsible left sidebar.
+
+Sidebar navigation:
+
+- Overview
+- Highway Explorer
+- Risk Analysis
+- Validation
+- Inspections
+- Field Officers
+- Corrective Actions
+- Activity History
+- Data and Methodology
+- Settings
+
+Include consistent outline icons.
+
+Top header:
+
+- PreSpot logo or compact product identity.
+- Selected highway corridor.
+- Analysis mode selector.
+- Dataset status.
+- Notification icon.
+- Current demonstration role.
+- Profile menu.
+- Demo controls.
+
+Include four compact overview statistics.
+
+1. Road Sections Analysed.
+2. High-Risk Sections.
+3. Pending Inspections.
+4. Resolved Cases.
+
+All statistics must be derived from application state.
+
+Do not hardcode these values.
+
+The dashboard should include:
+
+- Large interactive map.
+- 2D and 3D view toggle.
+- Fullscreen mode.
+- Map zoom and orientation controls.
+- Risk filters.
+- Corridor selection.
+- Search by kilometre or segment ID.
+- Collapsible risk ranking list.
+- Recent activity.
+- Risk legend.
+- Reset camera button.
+- Data freshness and source indicator.
+
+The map is the focal point of the dashboard.
+
+Avoid filling the screen with excessive analytical cards.
+
+When a road section is selected, smoothly open a right-side details panel.
+
+The selection must remain synchronised between:
+
+- Map.
+- 3D view.
+- Risk ranking list.
+- Segment detail panel.
+- Inspection creation form.
+
+============================================================
+9. GEOGRAPHICAL MAP
+============================================================
+
+Implement an interactive geographical map using MapLibre GL JS.
+
+Focus on the actual Chengalpattu–Tindivanam NH 32 highway corridor.
+
+Use processed GeoJSON LineString features for road segments.
+
+Each feature must have a unique segment identifier.
+
+Render segments according to calculated risk.
+
+Use different widths, outlines and colours for active and selected
+segments.
+
+The selected segment must become visually prominent.
+
+Provide map layers for:
+
+- Highway segments.
+- Nearby buildings.
+- Schools.
+- Hospitals.
+- Bus stops.
+- Road intersections.
+- Settlement clusters.
+- Existing inspections.
+- Official blackspots in validation mode only.
+- Additional inspection candidates.
+
+Only render layers for which a corresponding data source exists.
+
+Implement:
+
+- Hover segment preview.
+- Click to select.
+- Map zoom and rotation.
+- Smooth fly-to transitions.
+- Map legend.
+- Segment filtering.
+- Search.
+- Selected segment highlighting.
+- Toggleable infrastructure overlays.
+- Risk density heatmap where feasible.
+
+Use an appropriate permitted map tile source without exposing secrets.
+
+Do not depend on an unreliable external API for the core demonstration.
+
+Include a local MapLibre style or equivalent offline corridor rendering
+fallback using bundled geographical data.
+
+If external basemap tiles fail, continue displaying the highway,
+available local geographical features, segment interactions and risk
+colours.
+
+Do not display a blank screen.
+
+Maintain required OpenStreetMap and map provider attribution.
+
+Do not use unofficially scraped Google Maps imagery or restricted
+satellite imagery.
+
+============================================================
+10. INTERACTIVE THREE-DIMENSIONAL HIGHWAY
+============================================================
+
+This is one of the most important visual features.
+
+Build an impressive real-time interactive 3D highway environment using
+Three.js and React Three Fiber.
+
+Do not replace it with a static image.
+
+Do not use a simple flat image with animated CSS dots.
+
+Create genuine three-dimensional geometry.
+
+The 3D highway should visually communicate risk and support inspection
+decisions.
+
+Implement a detailed local road window around the selected segment.
+
+Recommended visible distance:
+Approximately 800 metres to 2 kilometres depending on device performance.
+
+Avoid rendering detailed geometry for the entire 70-kilometre corridor
+simultaneously.
+
+Use road coordinates converted into a local metric coordinate system.
+
+Generate road geometry along a curve derived from the selected geographical
+road alignment.
+
+Where geographical geometry is available, preserve meaningful road
+direction and curvature.
+
+Include:
+
+- Asphalt road surface.
+- Directional lanes.
+- White lane markings.
+- Road shoulders.
+- Central median where applicable.
+- Roadside terrain.
+- Safety barriers where known or represented illustratively.
+- Streetlights.
+- Roadside buildings.
+- Trees.
+- Settlement clusters.
+- Junctions where available.
+- School indicators.
+- Bus stop indicators.
+- Pedestrian exposure markers.
+- Low-poly moving cars.
+- Buses.
+- Trucks.
+- Two-wheelers where performance allows.
+
+Use procedurally generated or bundled original low-poly assets.
+
+Vehicles should:
+
+- Follow road curves.
+- Stay aligned with their respective lanes.
+- Move in appropriate directions.
+- Have varied speeds.
+- Maintain reasonable spacing.
+- Avoid obvious intersection with other vehicles.
+- Follow Indian left-hand traffic conventions.
+
+Vehicle movements are illustrative simulations.
+
+Display a small readable label:
+
+Simulated vehicle movement.
+
+Separate the highway into visible 100-metre sections.
+
+Represent each segment's risk through subtle coloured edge illumination,
+roadside markers and translucent geographical overlays.
+
+Avoid turning the entire road into a bright neon surface.
+
+The road must remain visually believable.
+
+High-risk sections should be visually distinct through:
+
+- Red boundary indicators.
+- Subtle animated pulses.
+- Floating risk score labels.
+- Selectable hazard markers.
+- Camera focus transitions.
+
+When the administrator selects a road segment:
+
+1. Smoothly transition the camera towards it.
+2. Highlight the selected boundaries.
+3. Reduce emphasis on surrounding segments.
+4. Display nearby relevant risk factors.
+5. Open the right-side information panel.
+6. Allow the administrator to create an inspection.
+
+Camera modes:
+
+- Cinematic overview.
+- Elevated inspection view.
+- Top-down view.
+- Free orbit view.
+- Reset camera.
+- Optional follow-road camera.
+
+Provide compact controls for:
+
+- Pause traffic simulation.
+- Toggle buildings.
+- Toggle risk markers.
+- Toggle infrastructure annotations.
+- Camera mode.
+- Fullscreen.
+- Return to geographical map.
+
+Use atmospheric lighting, restrained fog, directional light, subtle
+ambient occlusion where affordable and realistic shadows where supported.
+
+The result should have a polished dark engineering visualisation aesthetic.
+
+Do not imply that illustrative buildings, medians, road furniture or
+vehicles are surveyed real-world assets.
+
+Clearly distinguish measured geographical features from procedurally
+illustrated environmental details.
+
+Performance requirements:
+
+- Optimise for integrated graphics.
+- Target a smooth interactive experience on Intel Iris Xe class hardware.
+- Use InstancedMesh for repetitive objects.
+- Reuse geometries and materials.
+- Use adaptive pixel ratio.
+- Avoid unnecessary high-resolution textures.
+- Avoid excessive post-processing.
+- Avoid excessive dynamic shadows.
+- Dispose of unused geometries and materials.
+- Use level of detail.
+- Provide low, balanced and high quality settings.
+- Include a functional 2D fallback if WebGL is unavailable.
+
+The 3D environment should be visually impressive while remaining useful.
+
+============================================================
+11. GEOGRAPHICAL DATA PIPELINE
+============================================================
+
+Create a separate Python directory for geographical processing.
+
+Suggested structure:
+
+python/
+  requirements.txt
+  download_data.py
+  prepare_corridor.py
+  segment_highway.py
+  extract_features.py
+  calculate_risk.py
+  validate_predictions.py
+  run_pipeline.py
+  README.md
+
+Use public geographical data where accessible.
+
+Potential sources:
+
+- OpenStreetMap.
+- Open building footprint datasets.
+- Publicly accessible road geometry.
+- Permitted open infrastructure datasets.
+- Official MoRTH or NHAI blackspot records.
+
+Implement a reproducible workflow.
+
+Step 1:
+Obtain the relevant NH 32 geographical road alignment between
+Chengalpattu and Tindivanam.
+
+Step 2:
+Clean and verify the road geometry.
+
+Handle divided carriageways carefully.
+
+Avoid generating duplicate road segments for parallel carriageways
+unless direction-specific analysis is explicitly enabled.
+
+Use a documented centreline or representative alignment.
+
+Step 3:
+Convert coordinates into an appropriate metric projected coordinate
+reference system.
+
+For the selected area, verify whether UTM Zone 44N is appropriate.
+
+Step 4:
+Divide the road into approximately 100-metre segments.
+
+Handle any remaining shorter segment correctly.
+
+Step 5:
+Generate unique, stable segment IDs.
+
+Step 6:
+Create geographical buffers around segments to analyse nearby features.
+
+Use configurable distances, for example:
+
+- 50 metres.
+- 100 metres.
+- 250 metres.
+
+Document the purpose of each buffer.
+
+Step 7:
+Extract available characteristics.
+
+- Building count.
+- Building footprint area.
+- Building density.
+- Residential settlement proximity.
+- Schools.
+- Hospitals.
+- Bus stops.
+- Commercial establishments.
+- Road intersections.
+- Service road connections.
+- Lane information.
+- Road curvature.
+- Straightness.
+- Median presence where documented.
+- Speed limits where documented.
+- Pedestrian crossings where documented.
+
+Step 8:
+Compute geographical risk components.
+
+Step 9:
+Export processed files.
+
+public/data/
+  corridor.geojson
+  segments.geojson
+  buildings.geojson
+  points-of-interest.geojson
+  risk-scores.json
+  dataset-metadata.json
+  validation/
+    official-blackspots.geojson
+    validation-metadata.json
+
+Use actual geographical sources whenever they can be retrieved.
+
+If the development environment cannot access external geographical data,
+still create the complete Python scripts and a functional application
+with a clearly labelled demonstration dataset.
+
+Never fabricate coordinates and label them as verified real locations.
+
+Never invent official geographical boundaries.
+
+Never claim live data integrations that have not been implemented.
+
+If illustrative geographical data is necessary, store it in a separate
+demo dataset directory.
+
+Include a clear distinction between:
+
+Verified geographical data.
+Derived geographical features.
+Missing data.
+Estimated data.
+Simulated demonstration data.
+
+Provide a dataset information panel displaying:
+
+- Data source.
+- Processing date.
+- Coverage.
+- Missing fields.
+- Data completeness.
+- Whether the active dataset is verified or illustrative.
+- Reproducibility information.
+
+The application should automatically support switching from illustrative
+data to processed real data without rewriting the frontend.
+
+Do not use roadway kilometre values as exact geographical references
+unless the chainage alignment has been verified.
+
+If distances are generated from the start of the extracted geometry,
+label them as corridor-relative distances.
+
+============================================================
+12. CORE RISK ENGINE
+============================================================
+
+Implement an explainable geographical risk ranking model.
+
+The model must be deterministic, transparent and reproducible.
+
+Do not call a generative AI model to invent risk scores.
+
+Do not use known accident information to calculate risk.
+
+The primary components are:
+
+E = Exposure.
+S = Speed Potential.
+C = Conflict Potential.
+
+Each component should be normalised between 0 and 1.
+
+------------------------------------------------------------
+12.1 EXPOSURE
+------------------------------------------------------------
+
+Exposure represents the potential presence of vulnerable road users
+around the highway.
+
+Possible features:
+
+- Building density.
+- Residential development.
+- School proximity.
+- Hospital proximity.
+- Bus stop proximity.
+- Commercial activity.
+- Settlement concentration.
+
+Use distance-aware feature transformations.
+
+Prevent a single extreme value from dominating the entire score.
+
+Use documented robust normalisation or bounded transformations.
+
+------------------------------------------------------------
+12.2 SPEED POTENTIAL
+------------------------------------------------------------
+
+Speed potential represents how conducive the road design may be to
+higher vehicle speeds.
+
+Possible features:
+
+- Road straightness.
+- Lane count.
+- Road width where available.
+- Posted speed limits where available.
+- Road geometry.
+
+This is estimated speed potential.
+
+Do not describe it as measured vehicle speed.
+
+Avoid double counting the same geographical signal across multiple
+features.
+
+------------------------------------------------------------
+12.3 CONFLICT POTENTIAL
+------------------------------------------------------------
+
+Conflict potential represents opportunities for different road users
+to encounter each other.
+
+Possible features:
+
+- Intersections.
+- Village access roads.
+- Side-road connections.
+- Median openings.
+- Pedestrian crossing demand.
+- Roadside entry and exit points.
+- Missing pedestrian infrastructure only where absence is verified.
+
+Missing OpenStreetMap tags must never automatically be interpreted as
+verified absence of infrastructure.
+
+------------------------------------------------------------
+12.4 INITIAL FORMULA
+------------------------------------------------------------
+
+Implement the following initial proposed scoring formula:
+
+Risk Score = 100 × (0.70 × E × S + 0.30 × C)
+
+For example:
+
+Exposure = 0.90
+Speed Potential = 0.95
+Conflict Potential = 0.80
+
+Risk Score = 83.85
+
+Implement a unit test for this calculation.
+
+All initial component weights and the overall formula are provisional
+engineering hypotheses.
+
+Store all configurable parameters in a central versioned configuration
+file.
+
+Do not describe the weights as scientifically validated.
+
+Display the formula and its limitations inside the methodology page.
+
+Implement sensible handling of missing data.
+
+Missing features should reduce confidence or completeness and should
+not silently turn a dangerous area into a low-risk area.
+
+Where features are unavailable, use documented availability-aware
+weighting with minimum information requirements.
+
+Segments with insufficient information should be marked as:
+
+Insufficient data.
+
+Do not treat missing information as proof of safety.
+
+------------------------------------------------------------
+12.5 RISK LEVELS
+------------------------------------------------------------
+
+Use configurable initial visual thresholds:
+
+80–100: Critical.
+60–79.99: High.
+40–59.99: Moderate.
+0–39.99: Lower.
+
+These thresholds are demonstration prioritisation categories.
+
+Do not present them as official safety standards.
+
+Display lower-risk labels rather than declaring a road safe.
+
+The score is an inspection priority indicator.
+
+It is not an accident probability.
+
+Always make this distinction clear.
+
+------------------------------------------------------------
+12.6 RISK EXPLANATIONS
+------------------------------------------------------------
+
+Generate deterministic human-readable explanations using actual
+contributing features.
+
+Examples:
+
+- Dense residential development within 100 metres.
+- Multiple side-road intersections.
+- A nearby mapped school.
+- Long straight road alignment.
+- High exposure combined with high speed potential.
+- Limited mapped infrastructure information.
+
+Each explanation must correspond to an actual available feature.
+
+Show:
+
+- Overall score.
+- Exposure score.
+- Speed potential score.
+- Conflict score.
+- Data completeness.
+- Top contributing factors.
+- Available mapped evidence.
+- Recommended inspection type.
+- Source of each important feature.
+
+Do not generate unsupported observations.
+
+------------------------------------------------------------
+12.7 ANALYSIS MODES
+------------------------------------------------------------
+
+Implement two clearly separated analysis modes.
+
+Core Analysis:
+
+Uses verified or explicitly identified geographical data.
+
+Eligible for independent validation when the data meets requirements.
+
+Enhanced Demo:
+
+Displays optional simulated information such as:
+
+- Vehicle speeds.
+- Harsh braking events.
+- Traffic density.
+- Citizen observations.
+- Behavioural risk indicators.
+
+Simulated behavioural information must never alter the frozen core
+validation predictions.
+
+Give each mode an obvious visual label.
+
+============================================================
+13. INDEPENDENT BLACKSPOT VALIDATION
+============================================================
+
+This is the signature feature of PreSpot.
+
+Create a dedicated page named:
+
+Validation Lab
+
+The following four historical blackspot identifiers have been associated
+with the selected corridor in official highway documentation:
+
+TN (02)-441
+TN (03)-08
+TN-028
+TN-(02)-308
+
+TN-028 is associated with Maduranthagam Bypass in historical MoRTH
+documentation.
+
+These identifiers are reference leads.
+
+Do not invent their exact geographical coordinates, chainage ranges,
+accident counts or boundaries.
+
+Include the following official reference documents in the data source
+documentation where appropriate:
+
+https://nhai.gov.in/nhai/sites/default/files/mix_file/MIS_report_under_implementation-12-2025.pdf
+
+https://www.morth.gov.in/sites/default/files/circulars_document/12-Sanction_approval_of_permanent_long_term_remedial_measures_for_removal_of_identified_road_accident.pdf
+
+Create a separate official blackspot dataset schema containing:
+
+- Official ID.
+- Location name.
+- Highway.
+- Latitude and longitude where verified.
+- Start and end chainage when verified.
+- Official geographical geometry.
+- Historical assessment period.
+- Source document.
+- Source page.
+- Verification status.
+- Remedial action information where available.
+- Location uncertainty.
+- Eligibility for validation.
+
+Only geographically verified and appropriately matched locations should
+participate in real validation.
+
+Pending records must be displayed as awaiting geographical verification.
+
+Do not treat an entire town centre as a verified blackspot.
+
+Keep the validation data separate from the core scoring module.
+
+The geographical feature extraction and risk scoring code must never
+read official blackspot identifiers, coordinates or recorded accident
+counts.
+
+The validation module should consume frozen predictions separately.
+
+Implement the following interactive experience.
+
+------------------------------------------------------------
+STAGE 1 — RUN INDEPENDENT ANALYSIS
+------------------------------------------------------------
+
+Display the highway with all eligible analysed segments.
+
+Show the following process:
+
+- Loading geographical information.
+- Preparing road segments.
+- Evaluating settlement exposure.
+- Evaluating road geometry.
+- Evaluating conflict potential.
+- Calculating inspection priorities.
+- Finalising rankings.
+
+Perform actual browser-side calculations or load genuine precomputed
+results.
+
+Do not pretend to download or process live data if the dataset is bundled.
+
+Animations must represent the actual processing stage or be labelled
+as a playback of previously computed analysis.
+
+------------------------------------------------------------
+STAGE 2 — FREEZE PREDICTIONS
+------------------------------------------------------------
+
+Allow the administrator to select the road length prioritisation budget.
+
+Provide:
+
+- Top 5 percent.
+- Top 10 percent.
+- Top 20 percent.
+- Custom percentage.
+
+Default to the top 10 percent.
+
+Rank the road sections by the frozen risk model.
+
+Account for actual selected road length and any shorter final segment.
+
+Store a snapshot containing:
+
+- Selected segment IDs.
+- Risk scores.
+- Scoring configuration version.
+- Dataset version.
+- Evaluation budget.
+- Timestamp.
+
+Prevent parameter changes from silently changing the frozen result.
+
+------------------------------------------------------------
+STAGE 3 — REVEAL GOVERNMENT BLACKSPOTS
+------------------------------------------------------------
+
+Create an important primary action button:
+
+Reveal Official Blackspots
+
+When clicked:
+
+- Smoothly zoom out to the corridor.
+- Keep PreSpot's independent predictions visible.
+- Reveal verified official blackspot geometries.
+- Highlight overlapping prediction locations.
+- Display missed historical blackspots.
+- Display additional inspection candidates.
+- Reveal computed evaluation statistics.
+
+Use restrained cinematic transitions.
+
+Include a clear legend.
+
+Red:
+High-priority PreSpot prediction.
+
+Purple:
+Official historical blackspot.
+
+Highlighted overlap:
+Official location captured by selected predictions.
+
+Amber outline:
+Official blackspot outside the selected road budget.
+
+Teal marker:
+Additional candidate requiring inspection.
+
+Do not hide missed locations.
+
+------------------------------------------------------------
+STAGE 4 — EVALUATION METRICS
+------------------------------------------------------------
+
+Compute:
+
+- Total road length analysed.
+- Number of eligible segments.
+- Road length selected for inspection.
+- Percentage of road length prioritised.
+- Number of eligible verified blackspots.
+- Number captured.
+- Number missed.
+- Historical blackspot recall at the selected road length.
+- Additional inspection candidates.
+
+Recall = Captured eligible blackspots / Total eligible blackspots.
+
+Count each official blackspot only once, even if it overlaps multiple
+selected segments.
+
+Use a documented geographical overlap rule.
+
+Where precise official polygons or line ranges are unavailable, document
+any justified tolerance and show a sensitivity comparison.
+
+Do not silently expand matching ranges to improve performance.
+
+Group adjacent high-risk segments into meaningful candidate stretches
+to avoid inflating the number of proposed new locations.
+
+Do not call additional candidates confirmed accident blackspots.
+
+They require further field investigation.
+
+If no verified blackspot boundaries are available:
+
+- Show official reference IDs and verification status.
+- Disable genuine performance claims.
+- Display an informative pending verification state.
+- Optionally provide a separate illustrative validation demonstration
+  using entirely fictional labelled reference records.
+- Clearly identify those records as synthetic examples.
+
+Never invent a 75 percent, 90 percent or 100 percent validation result.
+
+------------------------------------------------------------
+STAGE 5 — BENCHMARKING
+------------------------------------------------------------
+
+Compare PreSpot against:
+
+1. Randomly prioritised road segments.
+2. Building density alone.
+3. The full PreSpot model.
+
+Use the same road length budget and matching criteria for each method.
+
+For random selection, use a reproducible seeded random procedure with
+multiple trials.
+
+For example, 1000 trials where computationally practical.
+
+Display the average and variability of baseline performance.
+
+Create a compact comparison chart.
+
+If PreSpot performs worse than a baseline, display that result honestly.
+
+Do not claim statistical significance from four blackspots.
+
+Explain that this is a small retrospective proof of concept and requires
+independent evaluation on additional corridors.
+
+Provide a separate sensitivity analysis tool with editable parameters.
+
+Label changed models as exploratory runs.
+
+Never overwrite the original frozen validation result.
+
+Include a limitation notice explaining that historical remedial works
+may have changed present-day road characteristics.
+
+Prefer pre-intervention geographical data where available.
+
+============================================================
+14. SEGMENT DETAILS PANEL
+============================================================
+
+When a segment is selected, display a polished sliding panel.
+
+Example layout:
+
+HIGH RISK
+
+Risk Score
+84 / 100
+
+Segment ID
+NH32-0272
+
+Road section
+Verified chainage or corridor-relative distance.
+
+Exposure
+90 / 100
+
+Speed potential
+95 / 100
+
+Conflict potential
+80 / 100
+
+Data completeness
+Derived from feature availability.
+
+Why this section is risky
+
+- Actual contributing factor 1.
+- Actual contributing factor 2.
+- Actual contributing factor 3.
+
+Nearby mapped infrastructure
+
+- Buildings.
+- Schools.
+- Intersections.
+- Healthcare facilities.
+
+Inspection information
+
+- Current status.
+- Assigned officer.
+- Last inspection.
+- Outstanding corrective action.
+
+Actions:
+
+View in 3D
+View mapped evidence
+Create inspection
+View inspection history
+Export segment summary
+
+Use calculated data from the selected segment.
+
+Do not reuse identical dummy information for every segment.
+
+============================================================
+15. INSPECTION MANAGEMENT
+============================================================
+
+Build a complete functioning inspection management system using IndexedDB.
+
+Administrators can:
+
+- Create inspection requests.
+- Select a road segment.
+- Assign an officer.
+- Set priority.
+- Set deadlines.
+- Specify inspection type.
+- Provide instructions.
+- Request photographic evidence.
+- Review inspection reports.
+- Return reports for clarification.
+- Request reinspection.
+- Approve reports.
+- Create corrective actions.
+- Verify completed corrective measures.
+- Close resolved cases.
+
+Implement the following workflow states:
+
+UNASSIGNED
+ASSIGNED
+ACKNOWLEDGED
+IN_PROGRESS
+SUBMITTED
+UNDER_REVIEW
+CHANGES_REQUESTED
+REINSPECTION_REQUIRED
+APPROVED
+CORRECTIVE_ACTION_PENDING
+VERIFICATION_PENDING
+RESOLVED
+CLOSED_WITH_JUSTIFICATION
+
+Use explicit, validated state transitions.
+
+Do not allow an inspection to become resolved simply because a photograph
+was uploaded.
+
+Show a clear timeline of actions.
+
+Implement forms with:
+
+- Required field validation.
+- Priority selection.
+- Date validation.
+- Success and error feedback.
+- Confirmation for destructive actions.
+- Search.
+- Filtering.
+- Sorting.
+- Empty states.
+
+Creating an inspection must update:
+
+- Inspection list.
+- Segment status.
+- Assigned officer workload.
+- Administrator statistics.
+- Officer dashboard.
+- Activity history.
+- Relevant notifications.
+
+Do not require a page refresh.
+
+Prevent accidental duplicate open inspections for the same segment.
+
+============================================================
+16. FIELD OFFICER RECOMMENDATION
+============================================================
+
+Create several fictional demonstration officers with realistic Tamil Nadu
+names and assigned geographical jurisdictions.
+
+Clearly identify them as sample accounts.
+
+Each officer should have:
+
+- Unique employee ID.
+- Name.
+- Jurisdiction.
+- Availability.
+- Pending assignments.
+- Completed assignments.
+- Sample location where applicable.
+- Last updated time.
+
+Implement a transparent recommendation algorithm based on:
+
+- Jurisdiction match.
+- Availability.
+- Pending workload.
+- Distance to the road section when location information exists.
+
+The administrator must retain the ability to manually select an eligible
+officer.
+
+Display the reason for a recommendation.
+
+Example:
+
+Recommended because the officer covers this jurisdiction and has fewer
+pending inspections.
+
+If sample locations are used, label calculated distance as based on
+demonstration locations.
+
+Do not imply live officer tracking.
+
+============================================================
+17. FIELD OFFICER MOBILE EXPERIENCE
+============================================================
+
+The field officer interface must be designed mobile-first.
+
+It should feel like a dedicated professional field inspection application.
+
+Use:
+
+- Clear typography.
+- Large touch targets.
+- Simple navigation.
+- Bottom navigation bar.
+- Compact assignment cards.
+- Clear priority indicators.
+- Minimal typing requirements.
+- Prominent inspection action buttons.
+
+Bottom navigation:
+
+Home
+Inspections
+History
+Profile
+
+Officer dashboard must show:
+
+- Assigned inspections.
+- Urgent inspections.
+- Pending reports.
+- Completed inspections.
+- Overdue tasks.
+- Newly assigned requests.
+
+When an officer opens an assignment, display:
+
+- Inspection ID.
+- Highway and segment location.
+- Geographical coordinates.
+- Risk score.
+- Contributing risk factors.
+- Administrator instructions.
+- Deadline.
+- Priority.
+- Map preview.
+- Acknowledge button.
+- Start inspection button.
+
+Provide a navigation action opening a supported external map navigation
+URL using the actual available coordinates.
+
+============================================================
+18. GPS VERIFICATION
+============================================================
+
+Implement browser geolocation using navigator.geolocation.
+
+Request permission only after the user explicitly starts location
+verification.
+
+Calculate the shortest available geographical distance from the officer's
+reported location to the assigned road segment.
+
+Use available accuracy information.
+
+Display:
+
+- Current GPS verification status.
+- Distance from assigned road segment.
+- Reported location accuracy.
+- Verification timestamp.
+- Permission status.
+
+Use a configurable demonstration tolerance.
+
+Do not describe this tolerance as an official inspection standard.
+
+Allow the officer to provide a documented exception if:
+
+- GPS permission is denied.
+- GPS accuracy is inadequate.
+- Network availability affects location services.
+- The officer cannot safely approach the segment.
+- The browser does not support the feature.
+
+Exceptions must be visible to the administrator.
+
+Do not instruct officers to stand on a carriageway or approach live traffic.
+
+Provide a clearly labelled demonstration location mode so a jury member
+can explore the inspection workflow from a different geographical location.
+
+Never label a simulated GPS observation as genuinely verified.
+
+Real GPS verification and demonstration verification must have distinct
+visual states.
+
+============================================================
+19. PHOTOGRAPHIC EVIDENCE AND REPORTS
+============================================================
+
+Implement real photograph upload functionality.
+
+Support:
+
+- Camera capture through compatible mobile browsers.
+- File selection.
+- Multiple images.
+- Image preview.
+- Removal before submission.
+- Image compression where appropriate.
+- Persistent storage through IndexedDB.
+- Capture or upload timestamp.
+- Officer identity.
+- Associated inspection ID.
+- Location verification status.
+- Available location metadata.
+
+Distinguish photographs captured directly from uploaded files.
+
+Do not claim that uploaded file timestamps prove capture authenticity.
+
+Allow safe exceptions where photographs cannot be collected.
+
+Provide a simple manual observation form containing:
+
+- Observed road safety issue.
+- Detailed observations.
+- Existing road infrastructure.
+- Severity assessment.
+- Recommended corrective measure.
+- Additional remarks.
+- Supporting photographs.
+- Declaration and submission.
+
+Do not implement generative AI photograph analysis.
+
+Do not implement voice recognition.
+
+Do not introduce dynamic AI-generated checklists.
+
+The selected project scope uses human field observations.
+
+Provide a report preview before submission.
+
+Upon submission:
+
+- Persist the report.
+- Update inspection status.
+- Add an activity event.
+- Notify the administrator within the prototype.
+- Make the report immediately available in administrator mode.
+
+Do not upload user photographs to external services.
+
+Include guidance to avoid capturing unnecessary personal information,
+identifiable faces and vehicle registration details.
+
+============================================================
+20. REPORT REVIEW AND CORRECTIVE ACTION
+============================================================
+
+Build an administrator review screen.
+
+Display:
+
+- Inspection details.
+- Assigned officer.
+- Submitted time.
+- Location verification.
+- GPS exceptions.
+- Photographs.
+- Officer observations.
+- Recommended corrective measures.
+- Previous inspection timeline.
+
+Provide functional actions:
+
+Approve report.
+Request clarification.
+Request reinspection.
+Create corrective action.
+Close with justification.
+
+Corrective action records must contain:
+
+- Action ID.
+- Related inspection.
+- Relevant road segment.
+- Description.
+- Recommended intervention.
+- Responsible authority or sample department.
+- Priority.
+- Target completion date.
+- Current status.
+- Before photographs.
+- After photographs.
+- Verification report.
+- Closure justification.
+
+Allow a demonstration administrator to record progress and completion.
+
+Provide side-by-side before and after evidence where available.
+
+After corrective work, allow a verification inspection.
+
+Only close the case after a documented decision.
+
+Do not automatically lower risk scores simply because an administrator
+marks an action complete.
+
+Risk reassessment must use updated geographical or verified infrastructure
+inputs.
+
+Clearly distinguish:
+
+Historical risk score.
+Current available risk score.
+Pending reassessment.
+
+============================================================
+21. DATA PERSISTENCE AND DEMO ACCOUNTS
+============================================================
+
+Use IndexedDB through a lightweight wrapper such as Dexie where appropriate.
+
+Create persistent stores for:
+
+- Officers.
+- Demo accounts.
+- Inspections.
+- Reports.
+- Photographs.
+- Corrective actions.
+- Notifications.
+- Activity history.
+- Frozen prediction snapshots.
+- Analysis preferences.
+
+Seed fictional operational records on first launch.
+
+Ensure that sample records are clearly distinguishable from official
+geographical and validation data.
+
+Do not reseed or overwrite user changes every time the page reloads.
+
+Provide:
+
+Reset demo data.
+Export demo case data.
+Clear uploaded photographs.
+Restore initial sample state.
+
+Display confirmation dialogs before deleting locally stored records.
+
+The prototype shares state within the same browser and origin.
+
+Do not claim real cross-device synchronisation.
+
+Include a small demonstration notice in settings explaining local data
+persistence.
+
+============================================================
+22. DEMONSTRATION DIRECTOR MODE
+============================================================
+
+Create a dedicated optional presentation mode for recording the hackathon
+demonstration video.
+
+This mode must use the actual working application components and data.
+
+Include a compact control button:
+
+Start Guided Demo
+
+The guided demo should support manual next and previous controls.
+
+Provide these demonstration stages:
+
+1. Introduce the selected NH 32 highway corridor.
+2. Display 100-metre segmentation.
+3. Run or replay independent geographical analysis.
+4. Highlight the highest-ranked eligible segments.
+5. Select an interesting high-risk segment.
+6. Transition into detailed 3D highway view.
+7. Explain the contributing risk factors.
+8. Return to the corridor map.
+9. Freeze risk predictions.
+10. Reveal verified official blackspots when available.
+11. Display independent benchmarking.
+12. Select an additional inspection candidate.
+13. Create an inspection request.
+14. Switch to the field officer.
+15. Demonstrate location verification and photo submission.
+16. Return to the administrator.
+17. Review the report.
+18. Demonstrate corrective action tracking.
+
+Provide cinematic yet restrained camera movements.
+
+Allow the user to hide unnecessary controls for screen recording.
+
+Provide a presentation-friendly fullscreen mode.
+
+Provide scene reset controls.
+
+The guided demo must never fabricate successful validation or silently
+insert predetermined inspection results.
+
+If a step requires unavailable verified data, explain the limitation and
+offer a clearly labelled illustrative demonstration.
+
+============================================================
+23. PROGRESSIVE WEB APP
+============================================================
+
+Configure the application as an installable Progressive Web App where
+supported.
+
+Include:
+
+- Web app manifest.
+- Original PreSpot application icons.
+- Appropriate theme colours.
+- Standalone display mode.
+- Responsive application layout.
+- Service worker or a compatible PWA plugin.
+- Basic application shell caching.
+- Locally bundled essential datasets.
+
+Ensure the application works even if installation is unavailable.
+
+Do not require installation to access the prototype.
+
+Support:
+
+- Desktop Chrome and Chromium-based browsers.
+- Mobile Android browsers.
+- Responsive layouts for tablets.
+- Graceful fallback on less capable devices.
+
+Handle service worker updates carefully so stale datasets do not
+silently replace new geographical information.
+
+Do not cache restricted external map tiles without permission.
+
+============================================================
+24. RESPONSIVE DESIGN
+============================================================
+
+Desktop administrator experience:
+
+- Optimise for 1366 × 768 and 1920 × 1080.
+- Maintain a large map viewport.
+- Collapsible navigation.
+- Floating information panels.
+- Smooth layout resizing.
+- No horizontal overflow.
+
+Mobile administrator experience:
+
+- Compact map.
+- Bottom sheets for segment information.
+- Simplified navigation.
+- Reduced visual complexity.
+
+Mobile field officer experience:
+
+- Optimise for widths between 360 and 430 pixels.
+- Large touch targets.
+- Bottom navigation.
+- Single-column forms.
+- Camera-friendly interaction.
+- Visible submission actions.
+- Readable text in outdoor conditions.
+
+Do not simply shrink the entire desktop dashboard onto a mobile screen.
+
+============================================================
+25. PROJECT FILE ORGANISATION
+============================================================
+
+Use a clean, modular project structure similar to:
+
+prespot/
+  public/
+    data/
+    demo-data/
+    icons/
+    assets/
+
+  src/
+    components/
+      ui/
+      layout/
+      dashboard/
+      map/
+      highway3d/
+      validation/
+      inspections/
+      officers/
+      reports/
+
+    pages/
+      Login/
+      Overview/
+      HighwayExplorer/
+      RiskAnalysis/
+      Validation/
+      Inspections/
+      FieldOfficers/
+      CorrectiveActions/
+      FieldDashboard/
+      Methodology/
+      Settings/
+
+    features/
+      risk/
+      geospatial/
+      validation/
+      inspection/
+      demo/
+
+    services/
+      storage/
+      location/
+      evidence/
+      datasets/
+
+    stores/
+    hooks/
+    types/
+    config/
+    utils/
+    styles/
+
+  python/
+  tests/
+  docs/
+
+  README.md
+  package.json
+  tsconfig.json
+  vite.config.ts
+
+Avoid one enormous App.tsx file.
+
+Separate business logic from presentation components.
+
+Create reusable components and strongly typed data models.
+
+Avoid unnecessary any types.
+
+Document complicated mathematical and geographical functions.
+
+============================================================
+26. REQUIRED DATA MODELS
+============================================================
+
+Create typed models for at least:
+
+RoadSegment
+RoadGeometry
+InfrastructureFeature
+RiskFeatures
+RiskAssessment
+RiskConfiguration
+DatasetMetadata
+DataSource
+OfficialBlackspot
+ValidationSnapshot
+ValidationResult
+Officer
+Inspection
+InspectionReport
+PhotoEvidence
+LocationVerification
+CorrectiveAction
+ActivityEvent
+Notification
+DemoSession
+
+Each geographical record should contain source and confidence information
+where relevant.
+
+Each inspection-related record should contain unique IDs, creation times
+and update times.
+
+Use stable identifiers rather than array indexes.
+
+============================================================
+27. TESTING REQUIREMENTS
+============================================================
+
+Create basic automated tests for:
+
+- Risk calculation.
+- Score normalisation.
+- Missing data handling.
+- Road segment ranking.
+- Road budget selection.
+- Blackspot overlap calculation.
+- Deduplication of official blackspots.
+- Random baseline reproducibility.
+- Isolation of validation labels from risk scoring.
+- Exclusion of simulated behavioural inputs from core validation.
+- Inspection state transitions.
+- Officer assignment.
+- GPS distance calculation.
+- Data persistence.
+
+Ensure that:
+
+- Changing official blackspot labels does not change geographical
+  prediction scores.
+- A submitted inspection is visible to the administrator.
+- An assigned inspection is visible to the designated demo officer.
+- Refreshing the browser preserves locally created inspections.
+- Missing map tiles do not crash the dashboard.
+- Missing external assets have fallbacks.
+- Missing verified geographical records do not produce fake results.
+- The application can run from a fresh installation.
+
+Run the build and resolve TypeScript errors whenever execution tools
+are available.
+
+Do not claim tests passed unless they were actually executed.
+
+============================================================
+28. README AND GITHUB SUBMISSION
+============================================================
+
+Create a professional README.md containing:
+
+- Project title.
+- Tagline.
+- Problem statement.
+- Proposed solution.
+- Key innovation.
+- Product features.
+- Architecture diagram using Mermaid.
+- Technology stack.
+- Prerequisites.
+- Installation instructions.
+- Frontend startup commands.
+- Production build commands.
+- Demonstration login instructions.
+- Role switching instructions.
+- Dataset description.
+- Python pipeline instructions.
+- Risk methodology.
+- Validation methodology.
+- Official reference sources.
+- Data limitations.
+- Demonstration limitations.
+- Current implementation status.
+- Future scope.
+- Deployment instructions.
+
+Include Windows PowerShell-compatible instructions.
+
+Include a .gitignore file.
+
+Do not include node_modules, build output, private credentials, local
+uploaded evidence or unnecessary generated files in the repository.
+
+Provide documentation for deploying the Vite frontend to Vercel.
+
+The deployment should use the normal static production build.
+
+Do not require a server-side API for the deployed prototype.
+
+Provide appropriate single-page application routing configuration.
+
+============================================================
+29. SUPPORTING HACKATHON DOCUMENTATION
+============================================================
+
+After the working application has been implemented, create supporting
+Markdown documentation.
+
+docs/concept-ppt.md
+
+Create a concise storyboard for a concept presentation covering:
+
+- Road safety problem.
+- Existing approach and limitations.
+- Proposed solution.
+- Core geographical methodology.
+- Application architecture.
+- Validation approach.
+- Expected impact.
+
+docs/pitch-deck.md
+
+Create a persuasive six-slide pitch deck outline covering:
+
+- The problem.
+- Why current approaches leave a gap.
+- PreSpot's innovation.
+- Working product demonstration.
+- Honest results and feasibility.
+- Scalability and future vision.
+
+docs/demo-video.md
+
+Create a professional 90–120 second demonstration video storyboard
+containing:
+
+- Opening hook.
+- Problem explanation.
+- Geographical risk identification.
+- 3D highway demonstration.
+- Independent blackspot validation.
+- Inspection workflow.
+- Corrective action tracking.
+- Closing impact statement.
+
+Use simple, confident, human-sounding English.
+
+Avoid generic AI-generated marketing language.
+
+Do not invent achieved results.
+
+Where actual evaluation results are unavailable, explicitly mark the
+corresponding content as pending evaluation.
+
+docs/jury-questions.md
+
+Include difficult jury questions and technically defensible answers
+regarding:
+
+- Why accident history is excluded from scoring.
+- Why the formula uses exposure and speed interaction.
+- How the scoring weights were chosen.
+- Whether the geographical data is genuine.
+- How blackspots are independently validated.
+- Whether the scores represent accident probabilities.
+- How the prototype handles missing geographical data.
+- What happens when a known blackspot is missed.
+- How the application scales to other highways.
+- What is currently simulated.
+- How the prototype could become a production system.
+
+These supporting documents are secondary to the working application.
+
+============================================================
+30. DEVELOPMENT PRIORITIES
+============================================================
+
+Implement the project in the following priority order.
+
+PRIORITY 1 — MUST WORK
+
+- Application startup.
+- Premium administrator dashboard.
+- Functional geographical map.
+- Road segmentation display.
+- Deterministic risk engine.
+- Interactive 3D highway.
+- Segment selection.
+- Risk explanation.
+- Independent validation module.
+- Honest dataset labelling.
+
+PRIORITY 2 — MUST WORK FOR DEMONSTRATION
+
+- Demo role switching.
+- Inspection creation.
+- Officer assignment.
+- Officer dashboard.
+- GPS verification.
+- Photograph uploads.
+- Report submission.
+- Administrator review.
+- Corrective action tracking.
+- Local persistence.
+
+PRIORITY 3 — POLISH
+
+- Smooth animations.
+- Fullscreen mode.
+- Guided demonstration.
+- Presentation controls.
+- Responsive refinements.
+- Data export.
+- PWA installation.
+- Additional visual effects.
+
+PRIORITY 4 — SUPPORTING MATERIAL
+
+- Python geographical processing scripts.
+- Additional validation sensitivity tools.
+- Expanded tests.
+- Documentation.
+- Presentation and video storyboards.
+
+The Python pipeline and supporting scripts must still be included in
+the completed repository.
+
+When verified real-world data is unavailable, preserve the functional
+frontend through the clearly labelled demonstration dataset while
+keeping real-world evaluation pending.
+
+Do not allow missing external data to prevent the user from experiencing
+the application.
+
+============================================================
+31. FINAL QUALITY REQUIREMENTS
+============================================================
+
+Before declaring the project complete, verify the following where the
+environment permits.
+
+1. The application starts successfully.
+2. The frontend builds successfully.
+3. The dashboard is visually polished.
+4. The map renders meaningful road sections.
+5. The 3D highway uses genuine interactive geometry.
+6. Vehicle animation works.
+7. Clicking different segments displays different actual data.
+8. Risk scores are calculated programmatically.
+9. Official validation labels are isolated from scoring.
+10. Validation metrics are computed rather than invented.
+11. Demo accounts function.
+12. Role switching preserves data.
+13. Inspection creation works.
+14. Officer assignment works.
+15. Photograph uploads work.
+16. Location permission denial is handled.
+17. Report submission works.
+18. Administrator approval works.
+19. Corrective action updates work.
+20. Browser refresh preserves local data.
+21. The application handles missing external map tiles.
+22. No primary buttons are decorative placeholders.
+23. There are no uncaught errors during the core demonstration.
+24. The README explains how to run the repository.
+25. Verified, derived and simulated data are distinguishable.
+
+At completion, provide a concise implementation status report showing:
+
+- Implemented features.
+- Features requiring external datasets.
+- Verified data currently available.
+- Simulated features.
+- Tests actually executed.
+- Build status.
+- Exact commands required to run the project.
+- Remaining manual configuration, if any.
+
+============================================================
+32. FINAL INSTRUCTION
+============================================================
+
+Start building the application immediately.
+
+Do not ask me to choose a technology stack, dashboard design, highway,
+risk model, user role or authentication approach.
+
+All major product decisions have already been made.
+
+Use your engineering judgement for minor implementation details.
+
+Do not reduce the project to a generic analytics dashboard.
+
+Do not create a marketing website.
+
+Do not build an unrelated chatbot.
+
+Do not produce a static visual mockup.
+
+Do not spend the entire response explaining what you intend to build.
+
+Create the application and its working source files.
+
+If the complete scope exceeds a single generation, first deliver a
+runnable vertical slice containing the map, 3D highway, risk engine,
+validation interface and inspection workflow.
+
+Then continue implementing the remaining modules without replacing
+working features.
+
+Preserve the premium visual identity throughout development.
+
+The final application should make a hackathon jury understand the core
+innovation within the first 15 seconds of seeing the dashboard.
+
+The single most important message that the product should communicate is:
+
+PreSpot helps highway authorities prioritise potentially dangerous road
+sections before sufficient accident history exists to draw attention
+to them.
+
+Build PreSpot.

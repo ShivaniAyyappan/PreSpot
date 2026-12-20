@@ -1,0 +1,33 @@
+{
+  "id": "/",
+  "name": "PreSpot — Proactive Highway Risk Intelligence",
+  "short_name": "PreSpot",
+  "description": "Proactive geospatial highway risk screening, 3D explorer, independent blackspot validation, and field inspection workflow for NH 32.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#EBE9E1",
+  "theme_color": "#EBE9E1",
+  "orientation": "any",
+  "categories": ["navigation", "utilities", "productivity"],
+  "icons": [
+    {
+      "src": "/icons/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

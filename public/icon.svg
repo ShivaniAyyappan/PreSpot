@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <rect width="128" height="128" rx="26" fill="#EBE9E1" />
+  <rect x="4" y="4" width="120" height="120" rx="22" stroke="#C8C0B0" stroke-width="2" />
+  <!-- Forward radar arc representing proactive detection -->
+  <path d="M36 44C44.5 34.5 54 30 64 30C74 30 83.5 34.5 92 44" stroke="#EFB11D" stroke-width="4.5" stroke-linecap="round" stroke-opacity="0.85" />
+  <path d="M46 54C51.5 48 57.5 45 64 45C70.5 45 76.5 48 82 54" stroke="#FFA2B6" stroke-width="4.5" stroke-linecap="round" stroke-opacity="0.95" />
+  <!-- Perspective highway road -->
+  <path d="M42 104L57 52H71L86 104" stroke="#261410" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <!-- Center dashes -->
+  <path d="M64 60V69M64 78V88M64 96V102" stroke="#D6536D" stroke-width="3.5" stroke-linecap="round" />
+  <!-- Risk location focal indicator ahead of the road -->
+  <circle cx="64" cy="40" r="8" fill="#E43D12" />
+  <circle cx="64" cy="40" r="3" fill="#FFFFFF" />
+</svg>

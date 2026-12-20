@@ -1,0 +1,11 @@
+{
+  "name": "Remix PreSpot — Proactive Highway Risk Intelligence",
+  "description": "Proactive geospatial road safety intelligence, independent blackspot validation, 3D highway explorer, and inspection management platform for the NH 32 Chengalpattu–Tindivanam corridor.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
